@@ -1,0 +1,72 @@
+{
+  "run_name": "lvroberta_pseudo_t085",
+  "model": "AiLab-IMCS-UL/lv-roberta-base",
+  "train_data": "lv_train (700) + 23762 pseudo-labels (τ=0.85)",
+  "hyperparameters": {
+    "lr": 3e-05,
+    "warmup_ratio": 0.1,
+    "max_epochs": 5,
+    "patience": 3,
+    "freeze_encoder": false,
+    "class_weights": [
+      0.43700090050697327,
+      2.6396892070770264,
+      3.0044214725494385
+    ]
+  },
+  "best_val_macro_f1": 0.5452,
+  "val": {
+    "macro_f1": 0.5452,
+    "macro_precision": 0.5445,
+    "macro_recall": 0.5467,
+    "accuracy": 0.62,
+    "f1_neutral": 0.7516,
+    "f1_offensive": 0.5361,
+    "f1_hate": 0.3478,
+    "confusion_matrix": [
+      [
+        59,
+        13,
+        6
+      ],
+      [
+        14,
+        26,
+        10
+      ],
+      [
+        6,
+        8,
+        8
+      ]
+    ]
+  },
+  "test": {
+    "macro_f1": 0.6194,
+    "macro_precision": 0.6206,
+    "macro_recall": 0.6329,
+    "accuracy": 0.7,
+    "f1_neutral": 0.8625,
+    "f1_offensive": 0.5556,
+    "f1_hate": 0.44,
+    "confusion_matrix": [
+      [
+        69,
+        7,
+        2
+      ],
+      [
+        10,
+        25,
+        16
+      ],
+      [
+        3,
+        7,
+        11
+      ]
+    ]
+  },
+  "n_pseudo_labels": 23762,
+  "confidence_threshold": 0.85
+}

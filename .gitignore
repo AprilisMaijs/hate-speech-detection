@@ -1,0 +1,42 @@
+# Model checkpoints (upload to HuggingFace Hub instead)
+pipeline/models/*/
+!pipeline/models/.gitkeep
+
+# Generated data (reproduced by running the pipeline)
+pipeline/data/external/
+pipeline/data/augmented/
+pipeline/data/translated/
+!pipeline/data/external/.gitkeep
+!pipeline/data/augmented/.gitkeep
+!pipeline/data/translated/.gitkeep
+
+# Logs
+pipeline/logs/*.log
+pipeline/logs/*.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Archives
+*.zip
+*.tar.gz
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments
+.env
+.venv
+venv/
+env/

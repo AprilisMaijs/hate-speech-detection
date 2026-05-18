@@ -1,0 +1,70 @@
+{
+  "run_name": "lvroberta_mixed_5050_2e5",
+  "model": "AiLab-IMCS-UL/lv-roberta-base",
+  "train_data": "mixed_5050 (1400 rows)",
+  "hyperparameters": {
+    "lr": 2e-05,
+    "warmup_ratio": 0.1,
+    "max_epochs": 5,
+    "patience": 3,
+    "freeze_encoder": false,
+    "class_weights": [
+      0.6600660085678101,
+      0.974251925945282,
+      2.18068528175354
+    ]
+  },
+  "best_val_macro_f1": 0.5965,
+  "val": {
+    "macro_f1": 0.5965,
+    "macro_precision": 0.6084,
+    "macro_recall": 0.5899,
+    "accuracy": 0.68,
+    "f1_neutral": 0.8,
+    "f1_offensive": 0.5895,
+    "f1_hate": 0.4,
+    "confusion_matrix": [
+      [
+        66,
+        8,
+        4
+      ],
+      [
+        16,
+        28,
+        6
+      ],
+      [
+        5,
+        9,
+        8
+      ]
+    ]
+  },
+  "test": {
+    "macro_f1": 0.6379,
+    "macro_precision": 0.6374,
+    "macro_recall": 0.6386,
+    "accuracy": 0.7133,
+    "f1_neutral": 0.8312,
+    "f1_offensive": 0.6538,
+    "f1_hate": 0.4286,
+    "confusion_matrix": [
+      [
+        64,
+        8,
+        6
+      ],
+      [
+        11,
+        34,
+        6
+      ],
+      [
+        1,
+        11,
+        9
+      ]
+    ]
+  }
+}

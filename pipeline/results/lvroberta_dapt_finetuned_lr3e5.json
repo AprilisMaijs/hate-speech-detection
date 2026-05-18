@@ -1,0 +1,70 @@
+{
+  "run_name": "lvroberta_dapt_finetuned_lr3e5",
+  "model": "C:\\Users\\marts\\Documents\\MARTS\\SKOLA\\MAGISTRS\\pipeline\\models\\lvroberta_dapt_pretrained",
+  "train_data": "lv_train (700 rows) from DAPT checkpoint",
+  "hyperparameters": {
+    "lr": 3e-05,
+    "warmup_ratio": 0.1,
+    "max_epochs": 5,
+    "patience": 3,
+    "freeze_encoder": false,
+    "class_weights": [
+      0.6392694115638733,
+      0.9929078221321106,
+      2.3333332538604736
+    ]
+  },
+  "best_val_macro_f1": 0.5528,
+  "val": {
+    "macro_f1": 0.5528,
+    "macro_precision": 0.5851,
+    "macro_recall": 0.5819,
+    "accuracy": 0.62,
+    "f1_neutral": 0.7654,
+    "f1_offensive": 0.4737,
+    "f1_hate": 0.4194,
+    "confusion_matrix": [
+      [
+        62,
+        5,
+        11
+      ],
+      [
+        16,
+        18,
+        16
+      ],
+      [
+        6,
+        3,
+        13
+      ]
+    ]
+  },
+  "test": {
+    "macro_f1": 0.5747,
+    "macro_precision": 0.611,
+    "macro_recall": 0.651,
+    "accuracy": 0.6333,
+    "f1_neutral": 0.7974,
+    "f1_offensive": 0.4267,
+    "f1_hate": 0.5,
+    "confusion_matrix": [
+      [
+        61,
+        7,
+        10
+      ],
+      [
+        12,
+        16,
+        23
+      ],
+      [
+        2,
+        1,
+        18
+      ]
+    ]
+  }
+}

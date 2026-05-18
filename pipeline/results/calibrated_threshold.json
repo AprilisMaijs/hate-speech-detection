@@ -1,0 +1,185 @@
+{
+  "run_name": "calibrated_threshold",
+  "model": "Temperature-scaled ensemble (30 models) + threshold tuning",
+  "train_data": "LV train (inference only)",
+  "n_models": 30,
+  "tau_offensive": 0.35,
+  "tau_hate": 0.35,
+  "calibrated_argmax_val_macro_f1": 0.4879,
+  "calibrated_argmax_test_macro_f1": 0.6864,
+  "best_val_macro_f1": 0.572,
+  "val": {
+    "macro_f1": 0.572,
+    "macro_precision": 0.5772,
+    "macro_recall": 0.5686,
+    "accuracy": 0.66,
+    "f1_neutral": 0.7826,
+    "f1_offensive": 0.5918,
+    "f1_hate": 0.3415,
+    "confusion_matrix": [
+      [
+        63,
+        12,
+        3
+      ],
+      [
+        12,
+        29,
+        9
+      ],
+      [
+        8,
+        7,
+        7
+      ]
+    ]
+  },
+  "test": {
+    "macro_f1": 0.6009,
+    "macro_precision": 0.5923,
+    "macro_recall": 0.6239,
+    "accuracy": 0.6533,
+    "f1_neutral": 0.8026,
+    "f1_offensive": 0.5,
+    "f1_hate": 0.5,
+    "confusion_matrix": [
+      [
+        61,
+        15,
+        2
+      ],
+      [
+        11,
+        24,
+        16
+      ],
+      [
+        2,
+        6,
+        13
+      ]
+    ]
+  },
+  "top_grid_results": [
+    {
+      "tau_offensive": 0.35,
+      "tau_hate": 0.35,
+      "val_macro_f1": 0.572,
+      "val_f1_hate": 0.3415
+    },
+    {
+      "tau_offensive": 0.3,
+      "tau_hate": 0.25,
+      "val_macro_f1": 0.5696,
+      "val_f1_hate": 0.4444
+    },
+    {
+      "tau_offensive": 0.35,
+      "tau_hate": 0.25,
+      "val_macro_f1": 0.5695,
+      "val_f1_hate": 0.4444
+    },
+    {
+      "tau_offensive": 0.35,
+      "tau_hate": 0.3,
+      "val_macro_f1": 0.5685,
+      "val_f1_hate": 0.3922
+    },
+    {
+      "tau_offensive": 0.3,
+      "tau_hate": 0.3,
+      "val_macro_f1": 0.5657,
+      "val_f1_hate": 0.3922
+    },
+    {
+      "tau_offensive": 0.3,
+      "tau_hate": 0.35,
+      "val_macro_f1": 0.5628,
+      "val_f1_hate": 0.3415
+    },
+    {
+      "tau_offensive": 0.35,
+      "tau_hate": 0.45,
+      "val_macro_f1": 0.5369,
+      "val_f1_hate": 0.2
+    },
+    {
+      "tau_offensive": 0.4,
+      "tau_hate": 0.35,
+      "val_macro_f1": 0.5325,
+      "val_f1_hate": 0.3415
+    },
+    {
+      "tau_offensive": 0.35,
+      "tau_hate": 0.2,
+      "val_macro_f1": 0.5286,
+      "val_f1_hate": 0.4051
+    },
+    {
+      "tau_offensive": 0.35,
+      "tau_hate": 0.4,
+      "val_macro_f1": 0.5273,
+      "val_f1_hate": 0.2222
+    },
+    {
+      "tau_offensive": 0.3,
+      "tau_hate": 0.4,
+      "val_macro_f1": 0.5249,
+      "val_f1_hate": 0.2222
+    },
+    {
+      "tau_offensive": 0.3,
+      "tau_hate": 0.45,
+      "val_macro_f1": 0.5244,
+      "val_f1_hate": 0.2
+    },
+    {
+      "tau_offensive": 0.3,
+      "tau_hate": 0.2,
+      "val_macro_f1": 0.523,
+      "val_f1_hate": 0.4051
+    },
+    {
+      "tau_offensive": 0.4,
+      "tau_hate": 0.3,
+      "val_macro_f1": 0.5211,
+      "val_f1_hate": 0.3922
+    },
+    {
+      "tau_offensive": 0.35,
+      "tau_hate": 0.5,
+      "val_macro_f1": 0.5206,
+      "val_f1_hate": 0.1429
+    },
+    {
+      "tau_offensive": 0.25,
+      "tau_hate": 0.25,
+      "val_macro_f1": 0.5198,
+      "val_f1_hate": 0.4444
+    },
+    {
+      "tau_offensive": 0.4,
+      "tau_hate": 0.25,
+      "val_macro_f1": 0.5164,
+      "val_f1_hate": 0.4444
+    },
+    {
+      "tau_offensive": 0.25,
+      "tau_hate": 0.3,
+      "val_macro_f1": 0.5144,
+      "val_f1_hate": 0.3922
+    },
+    {
+      "tau_offensive": 0.25,
+      "tau_hate": 0.35,
+      "val_macro_f1": 0.5101,
+      "val_f1_hate": 0.3415
+    },
+    {
+      "tau_offensive": 0.3,
+      "tau_hate": 0.5,
+      "val_macro_f1": 0.5075,
+      "val_f1_hate": 0.1429
+    }
+  ]
+}

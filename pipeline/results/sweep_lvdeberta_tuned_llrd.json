@@ -1,0 +1,72 @@
+{
+  "run_name": "lvdeberta_tuned_llrd",
+  "model": "AiLab-IMCS-UL/lv-deberta-base",
+  "train_data": "lv_train (700 rows)",
+  "hyperparameters": {
+    "base_lr": 5e-05,
+    "llrd_decay": 0.9,
+    "epochs": 15,
+    "warmup_ratio": 0.2,
+    "patience": 5,
+    "pooling": "cls",
+    "loss": "weighted_ce",
+    "class_weights": [
+      0.6392694115638733,
+      0.9929078221321106,
+      2.3333332538604736
+    ]
+  },
+  "best_val_macro_f1": 0.4971,
+  "val": {
+    "macro_f1": 0.4971,
+    "macro_precision": 0.494,
+    "macro_recall": 0.5095,
+    "accuracy": 0.5467,
+    "f1_neutral": 0.6623,
+    "f1_offensive": 0.4516,
+    "f1_hate": 0.3774,
+    "confusion_matrix": [
+      [
+        51,
+        14,
+        13
+      ],
+      [
+        21,
+        21,
+        8
+      ],
+      [
+        4,
+        8,
+        10
+      ]
+    ]
+  },
+  "test": {
+    "macro_f1": 0.5587,
+    "macro_precision": 0.559,
+    "macro_recall": 0.5917,
+    "accuracy": 0.6067,
+    "f1_neutral": 0.7534,
+    "f1_offensive": 0.4894,
+    "f1_hate": 0.4333,
+    "confusion_matrix": [
+      [
+        55,
+        14,
+        9
+      ],
+      [
+        11,
+        23,
+        17
+      ],
+      [
+        2,
+        6,
+        13
+      ]
+    ]
+  }
+}
