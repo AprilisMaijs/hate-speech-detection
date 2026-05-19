@@ -86,22 +86,13 @@ Requires Python 3.10+ and a CUDA-capable GPU for transformer training. The pipel
 
 ## Usage
 
-### Starting from the pre-split dataset (recommended)
+### Starting from the dataset (recommended)
 
-The train/val/test splits from [lv-hate-speech-1k](https://github.com/AprilisMaijs/lv-hate-speech-1k) should be placed in `pipeline/data/`:
-
-```
-pipeline/data/
-├── dataset_clean.csv
-├── lv_train.csv
-├── lv_val.csv
-└── lv_test.csv
-```
-
-Then skip step 01 and run from step 06 onward:
+Download `lv_hate_speech_full.csv` from [lv-hate-speech-1k](https://github.com/AprilisMaijs/lv-hate-speech-1k) and run step 01 to generate the train/val/test splits, then continue from step 06:
 
 ```bash
 cd pipeline
+python run_all.py --only 01_prepare_data
 python run_all.py --resume
 ```
 
