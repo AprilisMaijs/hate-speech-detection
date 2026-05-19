@@ -152,7 +152,7 @@ python run_all.py --continue-on-error             # don't stop on step failure
 
 Fine-tuned model checkpoints are available on HuggingFace Hub:
 
-> **[AprilisMaijs/lv-hate-speech-detection](https://huggingface.co/AprilisMaijs/lv-hate-speech-detection)**
+> **[Apriilis/lv-hate-speech-detection](https://huggingface.co/Apriilis/lv-hate-speech-detection)**
 
 The best single model (`lv-roberta-base`, `lvroberta_lr3e5`) achieves macro-F1 = **0.6639** on the test set.
 
