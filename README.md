@@ -74,6 +74,19 @@ hate-speech-detection/
 
 ---
 
+## Labeling Tool
+
+`labeler.py` is the terminal CLI used to annotate the dataset. It requires no dependencies beyond the standard library.
+
+```bash
+python3 labeler.py                        # opens lv_flagged_for_labeling.csv by default
+python3 labeler.py path/to/file.csv       # or specify a file
+```
+
+Controls: `j` = neutral, `k` = offensive, `l` = hate speech, `s` = skip, `u` = undo, `q` = save & quit.
+
+---
+
 ## Setup
 
 ```bash
