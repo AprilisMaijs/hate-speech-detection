@@ -108,6 +108,18 @@ python run_all.py --only 27_train_lv_encoders
 
 To reproduce the full pipeline including data preparation, place `lv_flagged_for_labeling.csv` in the parent directory of `pipeline/` and run:
 
+The source file must be a CSV with the following columns:
+
+| Column | Description |
+|--------|-------------|
+| `id` | Unique comment ID |
+| `text` | Raw comment text (Latvian) |
+| `year` | Year of publication |
+| `keyword_flag` | 1 if flagged by keyword filter, 0 otherwise |
+| `label` | Annotation label: 0 = neutral, 1 = offensive, 2 = hate speech |
+
+Script `01_prepare_data.py` reads this file, cleans the text, and produces the 700/150/150 train/val/test split in `pipeline/data/`.
+
 ```bash
 cd pipeline
 python run_all.py
